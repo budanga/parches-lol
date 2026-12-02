@@ -1,5 +1,13 @@
 [
  {
+  "title": "Resumen Anual de LoL 2026",
+  "publishedAt": "2026-12-01T17:00:00.000Z",
+  "url": "https://account.riotgames.com/#communication-preferences",
+  "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/8b48e7cb0f8668db9e0f40cf430296355bc3821a-1214x683.jpg?accountingTag=LoL",
+  "description": "¡Revisa tu configuración de correo y revive los mejores y peores momentos de tu año en LoL el 17/12!",
+  "category": "game-updates"
+ },
+ {
   "title": "Notas de la versión 26.23 de League of Legends",
   "publishedAt": "2026-11-17T19:00:00.000Z",
   "url": "https://www.leagueoflegends.com/es-mx/news/game-updates/league-of-legends-patch-26-23-notes",
@@ -229,14 +237,6 @@
   "url": "https://www.youtube.com/watch?v=3ExcBUbQMrs",
   "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/2b7d1b7f87e260d94c8d6b50742acfddb787544f-1920x1080.jpg?accountingTag=LoL",
   "description": "Todo lo que necesitas saber para dominar a los campeones, objetos y estrategias de LoL Classic.",
-  "category": "game-updates"
- },
- {
-  "title": "Notas de la versión 26.15 de League of Legends",
-  "publishedAt": "2026-07-28T18:00:00.000Z",
-  "url": "https://www.leagueoflegends.com/es-mx/news/game-updates/league-of-legends-patch-26-15-notes",
-  "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/a88a30771c4450415ee6fb2769bb056a5b52993a-1920x1080.jpg?accountingTag=LoL",
-  "description": "Arrancamos la Temporada 3… ¡¿pero de qué año?!",
   "category": "game-updates"
  }
 ]
