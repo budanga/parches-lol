@@ -8,6 +8,96 @@
  ],
  "entries": [
   {
+   "patch": "26.24",
+   "publishedAt": "2026-12-08T19:00:00.000Z",
+   "changes": [
+    {
+     "sectionTitle": "Campeones",
+     "sectionId": "patch-champions",
+     "midPatch": false,
+     "entity": {
+      "kind": "champion",
+      "id": "Nocturne",
+      "name": "Nocturne"
+     },
+     "part": "base",
+     "partTitle": "Estadísticas base",
+     "spellKey": null,
+     "tag": null,
+     "kind": "stat",
+     "attribute": "Crecimiento de Daño de Ataque",
+     "before": "2.6",
+     "after": "3",
+     "text": "Crecimiento de Daño de Ataque: 2.6 ⇒ 3",
+     "id": "39225a8ea198",
+     "section": "champions",
+     "tags": [
+      "Fighter",
+      "Assassin"
+     ],
+     "verification": "unchecked",
+     "gameData": null,
+     "addedLater": false
+    },
+    {
+     "sectionTitle": "Campeones",
+     "sectionId": "patch-champions",
+     "midPatch": false,
+     "entity": {
+      "kind": "champion",
+      "id": "Nocturne",
+      "name": "Nocturne"
+     },
+     "part": "base",
+     "partTitle": "Estadísticas base",
+     "spellKey": null,
+     "tag": null,
+     "kind": "stat",
+     "attribute": "Crecimiento de Armadura",
+     "before": "4.2",
+     "after": "4.6",
+     "text": "Crecimiento de Armadura: 4.2 ⇒ 4.6",
+     "id": "5d9749cbb17e",
+     "section": "champions",
+     "tags": [
+      "Fighter",
+      "Assassin"
+     ],
+     "verification": "verified",
+     "gameData": null,
+     "addedLater": false
+    },
+    {
+     "sectionTitle": "Campeones",
+     "sectionId": "patch-champions",
+     "midPatch": false,
+     "entity": {
+      "kind": "champion",
+      "id": "Nocturne",
+      "name": "Nocturne"
+     },
+     "part": "base",
+     "partTitle": "Estadísticas base",
+     "spellKey": null,
+     "tag": null,
+     "kind": "stat",
+     "attribute": "Crecimiento de Resistencia Mágica",
+     "before": "1.55",
+     "after": "2.05",
+     "text": "Crecimiento de Resistencia Mágica: 1.55 ⇒ 2.05",
+     "id": "e57a934ac3f1",
+     "section": "champions",
+     "tags": [
+      "Fighter",
+      "Assassin"
+     ],
+     "verification": "verified",
+     "gameData": null,
+     "addedLater": false
+    }
+   ]
+  },
+  {
    "patch": "26.19",
    "publishedAt": "2026-09-22T18:00:00.000Z",
    "changes": [

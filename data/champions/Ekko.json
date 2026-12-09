@@ -8,6 +8,68 @@
  ],
  "entries": [
   {
+   "patch": "26.24",
+   "publishedAt": "2026-12-08T19:00:00.000Z",
+   "changes": [
+    {
+     "sectionTitle": "Campeones",
+     "sectionId": "patch-champions",
+     "midPatch": false,
+     "entity": {
+      "kind": "champion",
+      "id": "Ekko",
+      "name": "Ekko"
+     },
+     "part": "base",
+     "partTitle": "Estadísticas base",
+     "spellKey": null,
+     "tag": null,
+     "kind": "stat",
+     "attribute": "Crecimiento de Maná",
+     "before": "70 / nivel",
+     "after": "60 / nivel",
+     "text": "Crecimiento de Maná: 70 / nivel ⇒ 60 / nivel",
+     "id": "17039cf2bda7",
+     "section": "champions",
+     "tags": [
+      "Assassin",
+      "Mage"
+     ],
+     "verification": "verified",
+     "gameData": null,
+     "addedLater": false
+    },
+    {
+     "sectionTitle": "Campeones",
+     "sectionId": "patch-champions",
+     "midPatch": false,
+     "entity": {
+      "kind": "champion",
+      "id": "Ekko",
+      "name": "Ekko"
+     },
+     "part": "base",
+     "partTitle": "Estadísticas base",
+     "spellKey": null,
+     "tag": null,
+     "kind": "stat",
+     "attribute": "Regeneración de Vida por cada 5",
+     "before": "9 + 0.9 / nivel",
+     "after": "8 + 0.9 / nivel",
+     "text": "Regeneración de Vida por cada 5: 9 + 0.9 / nivel ⇒ 8 + 0.9 / nivel",
+     "id": "8753e3710f66",
+     "section": "champions",
+     "tags": [
+      "Assassin",
+      "Mage"
+     ],
+     "verification": "unchecked",
+     "gameData": null,
+     "addedLater": false
+    }
+   ]
+  },
+  {
    "patch": "26.23",
    "publishedAt": "2026-11-17T19:00:00.000Z",
    "changes": [

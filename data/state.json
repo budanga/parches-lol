@@ -188,6 +188,11 @@
   "25.S1.1": {
    "url": "https://www.leagueoflegends.com/es-mx/news/game-updates/patch-25-s1-1-notes/",
    "rev": "YcA5WSLAmTmULVpZA44LP3"
+  },
+  "26.24": {
+   "url": "https://www.leagueoflegends.com/es-mx/news/game-updates/league-of-legends-patch-26-24-notes/",
+   "rev": "0yaHB26es8eioKVD0sFheP",
+   "incomplete": true
   }
  }
 }

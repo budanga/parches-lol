@@ -8,6 +8,96 @@
  ],
  "entries": [
   {
+   "patch": "26.24",
+   "publishedAt": "2026-12-08T19:00:00.000Z",
+   "changes": [
+    {
+     "sectionTitle": "Campeones",
+     "sectionId": "patch-champions",
+     "midPatch": false,
+     "entity": {
+      "kind": "champion",
+      "id": "Kaisa",
+      "name": "Kai'Sa"
+     },
+     "part": "Q",
+     "partTitle": "Q: Lluvia de Icathia",
+     "spellKey": "KaisaQ",
+     "tag": null,
+     "kind": "stat",
+     "attribute": "Daño",
+     "before": "40 / 55 / 70 / 85 / 100 (+55% de Daño de Ataque adicional) (+20% de Poder de Habilidad)",
+     "after": "35 / 50 / 65 / 80 / 95 (+55% de Daño de Ataque adicional) (+15% de Poder de Habilidad)",
+     "text": "Daño: 40 / 55 / 70 / 85 / 100 (+55% de Daño de Ataque adicional) (+20% de Poder de Habilidad) ⇒ 35 / 50 / 65 / 80 / 95 (+55% de Daño de Ataque adicional) (+15% de Poder de Habilidad)",
+     "id": "d80dd54f3f7d",
+     "section": "champions",
+     "tags": [
+      "Marksman",
+      "Mage"
+     ],
+     "verification": "unchecked",
+     "gameData": null,
+     "addedLater": false
+    },
+    {
+     "sectionTitle": "Campeones",
+     "sectionId": "patch-champions",
+     "midPatch": false,
+     "entity": {
+      "kind": "champion",
+      "id": "Kaisa",
+      "name": "Kai'Sa"
+     },
+     "part": "Q",
+     "partTitle": "Q: Lluvia de Icathia",
+     "spellKey": "KaisaQ",
+     "tag": null,
+     "kind": "stat",
+     "attribute": "Daño máximo a un solo objetivo sin evolucionar",
+     "before": "90 / 123.75 / 157.5 / 191.25 / 225 (+123.75% de Daño de Ataque adicional) (+45% de Poder de Habilidad)",
+     "after": "78.75 / 112.5 / 146.25 / 180 / 213.75 (+123.75% de Daño de Ataque adicional) (+33.75% de Poder de Habilidad)",
+     "text": "Daño máximo a un solo objetivo sin evolucionar: 90 / 123.75 / 157.5 / 191.25 / 225 (+123.75% de Daño de Ataque adicional) (+45% de Poder de Habilidad) ⇒ 78.75 / 112.5 / 146.25 / 180 / 213.75 (+123.75% de Daño de Ataque adicional) (+33.75% de Poder de Habilidad)",
+     "id": "11e30c7a3838",
+     "section": "champions",
+     "tags": [
+      "Marksman",
+      "Mage"
+     ],
+     "verification": "unchecked",
+     "gameData": null,
+     "addedLater": false
+    },
+    {
+     "sectionTitle": "Campeones",
+     "sectionId": "patch-champions",
+     "midPatch": false,
+     "entity": {
+      "kind": "champion",
+      "id": "Kaisa",
+      "name": "Kai'Sa"
+     },
+     "part": "Q",
+     "partTitle": "Q: Lluvia de Icathia",
+     "spellKey": "KaisaQ",
+     "tag": null,
+     "kind": "stat",
+     "attribute": "Daño máximo evolucionado a un solo objetivo",
+     "before": "150 / 206.25 / 262.5 / 318.75 / 375 (+206.25% de Daño de Ataque adicional) (+75% de Poder de Habilidad)",
+     "after": "131.25 / 187.5 / 243.75 / 300 / 356.25 (+206.25% de Daño de Ataque adicional) (+56.25% de Poder de Habilidad)",
+     "text": "Daño máximo evolucionado a un solo objetivo: 150 / 206.25 / 262.5 / 318.75 / 375 (+206.25% de Daño de Ataque adicional) (+75% de Poder de Habilidad) ⇒ 131.25 / 187.5 / 243.75 / 300 / 356.25 (+206.25% de Daño de Ataque adicional) (+56.25% de Poder de Habilidad)",
+     "id": "e1707bde3cf2",
+     "section": "champions",
+     "tags": [
+      "Marksman",
+      "Mage"
+     ],
+     "verification": "unchecked",
+     "gameData": null,
+     "addedLater": false
+    }
+   ]
+  },
+  {
    "patch": "26.15",
    "publishedAt": "2026-07-28T18:00:00.000Z",
    "changes": [

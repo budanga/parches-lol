@@ -8,6 +8,152 @@
  ],
  "entries": [
   {
+   "patch": "26.24",
+   "publishedAt": "2026-12-08T19:00:00.000Z",
+   "changes": [
+    {
+     "sectionTitle": "Classic",
+     "sectionId": "patch-classic",
+     "midPatch": false,
+     "entity": {
+      "kind": "champion",
+      "id": "Urgot",
+      "name": "Urgot"
+     },
+     "part": "base",
+     "partTitle": "Estadísticas base",
+     "spellKey": null,
+     "tag": null,
+     "kind": "stat",
+     "attribute": "Velocidad de proyectiles del ataque básico",
+     "before": "1300",
+     "after": "1600",
+     "text": "Velocidad de proyectiles del ataque básico: 1300 ⇒ 1600",
+     "id": "aee07a2c46ae",
+     "section": "modes",
+     "tags": [
+      "Fighter",
+      "Tank"
+     ],
+     "verification": "unchecked",
+     "gameData": null,
+     "addedLater": false
+    },
+    {
+     "sectionTitle": "Classic",
+     "sectionId": "patch-classic",
+     "midPatch": false,
+     "entity": {
+      "kind": "champion",
+      "id": "Urgot",
+      "name": "Urgot"
+     },
+     "part": "Q",
+     "partTitle": "Q: Cazador Ácido",
+     "spellKey": null,
+     "tag": null,
+     "kind": "text",
+     "attribute": null,
+     "before": null,
+     "after": null,
+     "text": "Corrección de error: Corregimos un error que impedía fijar a las mascotas como objetivo",
+     "id": "7193f95cc1ba",
+     "section": "modes",
+     "tags": [
+      "Fighter",
+      "Tank"
+     ],
+     "verification": "unchecked",
+     "gameData": null,
+     "addedLater": false
+    },
+    {
+     "sectionTitle": "Classic",
+     "sectionId": "patch-classic",
+     "midPatch": false,
+     "entity": {
+      "kind": "champion",
+      "id": "Urgot",
+      "name": "Urgot"
+     },
+     "part": "W",
+     "partTitle": "W: Condensador de Terror",
+     "spellKey": null,
+     "tag": null,
+     "kind": "stat",
+     "attribute": "Escudo",
+     "before": "80 / 130 / 180 / 230 / 280",
+     "after": "60 / 100 / 140 / 180 / 220 + 8% de Maná Máximo (80% de Tasa de Poder de Habilidad sin cambios)",
+     "text": "Escudo: 80 / 130 / 180 / 230 / 280 ⇒ 60 / 100 / 140 / 180 / 220 + 8% de Maná Máximo (80% de Tasa de Poder de Habilidad sin cambios)",
+     "id": "185e27cc59dc",
+     "section": "modes",
+     "tags": [
+      "Fighter",
+      "Tank"
+     ],
+     "verification": "unchecked",
+     "gameData": null,
+     "addedLater": false
+    },
+    {
+     "sectionTitle": "Classic",
+     "sectionId": "patch-classic",
+     "midPatch": false,
+     "entity": {
+      "kind": "champion",
+      "id": "Urgot",
+      "name": "Urgot"
+     },
+     "part": "R",
+     "partTitle": "R: Inversor de Posición Hipercinético",
+     "spellKey": null,
+     "tag": null,
+     "kind": "stat",
+     "attribute": "Enfriamiento",
+     "before": "120",
+     "after": "120 / 100 / 80",
+     "text": "Enfriamiento: 120 ⇒ 120 / 100 / 80",
+     "id": "00084b890f80",
+     "section": "modes",
+     "tags": [
+      "Fighter",
+      "Tank"
+     ],
+     "verification": "unchecked",
+     "gameData": null,
+     "addedLater": false
+    },
+    {
+     "sectionTitle": "Classic",
+     "sectionId": "patch-classic",
+     "midPatch": false,
+     "entity": {
+      "kind": "champion",
+      "id": "Urgot",
+      "name": "Urgot"
+     },
+     "part": "R",
+     "partTitle": "R: Inversor de Posición Hipercinético",
+     "spellKey": null,
+     "tag": null,
+     "kind": "stat",
+     "attribute": "Costo de Maná",
+     "before": "120",
+     "after": "100",
+     "text": "Costo de Maná: 120 ⇒ 100",
+     "id": "f847b2375337",
+     "section": "modes",
+     "tags": [
+      "Fighter",
+      "Tank"
+     ],
+     "verification": "unchecked",
+     "gameData": null,
+     "addedLater": false
+    }
+   ]
+  },
+  {
    "patch": "26.23",
    "publishedAt": "2026-11-17T19:00:00.000Z",
    "changes": [

@@ -8,6 +8,96 @@
  ],
  "entries": [
   {
+   "patch": "26.24",
+   "publishedAt": "2026-12-08T19:00:00.000Z",
+   "changes": [
+    {
+     "sectionTitle": "Campeones",
+     "sectionId": "patch-champions",
+     "midPatch": false,
+     "entity": {
+      "kind": "champion",
+      "id": "Briar",
+      "name": "Briar"
+     },
+     "part": "Q",
+     "partTitle": "Q: Golpe de Adrenalina",
+     "spellKey": "BriarQ",
+     "tag": null,
+     "kind": "stat",
+     "attribute": "Daño",
+     "before": "60 / 85 / 110 / 135 / 160 (+80% de Daño de Ataque adicional) (+60% de Poder de Habilidad)",
+     "after": "60 / 85 / 110 / 135 / 160 (+60% de Daño de Ataque adicional) (+60% de Poder de Habilidad)",
+     "text": "Daño: 60 / 85 / 110 / 135 / 160 (+80% de Daño de Ataque adicional) (+60% de Poder de Habilidad) ⇒ 60 / 85 / 110 / 135 / 160 (+60% de Daño de Ataque adicional) (+60% de Poder de Habilidad)",
+     "id": "0fec7d9d40f6",
+     "section": "champions",
+     "tags": [
+      "Fighter",
+      "Assassin"
+     ],
+     "verification": "unchecked",
+     "gameData": null,
+     "addedLater": false
+    },
+    {
+     "sectionTitle": "Campeones",
+     "sectionId": "patch-champions",
+     "midPatch": false,
+     "entity": {
+      "kind": "champion",
+      "id": "Briar",
+      "name": "Briar"
+     },
+     "part": "E",
+     "partTitle": "E: Grito Escalofriante",
+     "spellKey": "BriarE",
+     "tag": null,
+     "kind": "stat",
+     "attribute": "Daño de muro",
+     "before": "140 / 215 / 290 / 365 / 440 (+240% de Daño de Ataque adicional) (+240% de Poder de Habilidad)",
+     "after": "120 / 185 / 250 / 315 / 380 (+200% de Daño de Ataque adicional) (+240% de Poder de Habilidad)",
+     "text": "Daño de muro: 140 / 215 / 290 / 365 / 440 (+240% de Daño de Ataque adicional) (+240% de Poder de Habilidad) ⇒ 120 / 185 / 250 / 315 / 380 (+200% de Daño de Ataque adicional) (+240% de Poder de Habilidad)",
+     "id": "ebf41e4dfb9b",
+     "section": "champions",
+     "tags": [
+      "Fighter",
+      "Assassin"
+     ],
+     "verification": "unchecked",
+     "gameData": null,
+     "addedLater": false
+    },
+    {
+     "sectionTitle": "Campeones",
+     "sectionId": "patch-champions",
+     "midPatch": false,
+     "entity": {
+      "kind": "champion",
+      "id": "Briar",
+      "name": "Briar"
+     },
+     "part": "E",
+     "partTitle": "E: Grito Escalofriante",
+     "spellKey": "BriarE",
+     "tag": null,
+     "kind": "stat",
+     "attribute": "Daño máximo",
+     "before": "220 / 330 / 440 / 550 / 660 (+340% de Daño de Ataque adicional) (+340% de Poder de Habilidad)",
+     "after": "200 / 300 / 400 / 500 / 600 (+300% de Daño de Ataque adicional) (+340% de Poder de Habilidad)",
+     "text": "Daño máximo: 220 / 330 / 440 / 550 / 660 (+340% de Daño de Ataque adicional) (+340% de Poder de Habilidad) ⇒ 200 / 300 / 400 / 500 / 600 (+300% de Daño de Ataque adicional) (+340% de Poder de Habilidad)",
+     "id": "d0c75cd1b686",
+     "section": "champions",
+     "tags": [
+      "Fighter",
+      "Assassin"
+     ],
+     "verification": "unchecked",
+     "gameData": null,
+     "addedLater": false
+    }
+   ]
+  },
+  {
    "patch": "26.21",
    "publishedAt": "2026-10-20T18:00:00.000Z",
    "changes": [

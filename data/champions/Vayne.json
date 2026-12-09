@@ -8,6 +8,40 @@
  ],
  "entries": [
   {
+   "patch": "26.24",
+   "publishedAt": "2026-12-08T19:00:00.000Z",
+   "changes": [
+    {
+     "sectionTitle": "Campeones",
+     "sectionId": "patch-champions",
+     "midPatch": false,
+     "entity": {
+      "kind": "champion",
+      "id": "Vayne",
+      "name": "Vayne"
+     },
+     "part": "Q",
+     "partTitle": "Q: Voltereta",
+     "spellKey": "VayneTumble",
+     "tag": null,
+     "kind": "stat",
+     "attribute": "Daño adicional",
+     "before": "75 / 85 / 95 / 105 / 115% de Daño de Ataque (+50% de Poder de Habilidad)",
+     "after": "85 / 95 / 105 / 115 / 125% de Daño de Ataque (+50% de Poder de Habilidad)",
+     "text": "Daño adicional: 75 / 85 / 95 / 105 / 115% de Daño de Ataque (+50% de Poder de Habilidad) ⇒ 85 / 95 / 105 / 115 / 125% de Daño de Ataque (+50% de Poder de Habilidad)",
+     "id": "d8c41205541d",
+     "section": "champions",
+     "tags": [
+      "Marksman",
+      "Assassin"
+     ],
+     "verification": "unchecked",
+     "gameData": null,
+     "addedLater": false
+    }
+   ]
+  },
+  {
    "patch": "26.23",
    "publishedAt": "2026-11-17T19:00:00.000Z",
    "changes": [

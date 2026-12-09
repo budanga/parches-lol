@@ -8,6 +8,68 @@
  ],
  "entries": [
   {
+   "patch": "26.24",
+   "publishedAt": "2026-12-08T19:00:00.000Z",
+   "changes": [
+    {
+     "sectionTitle": "Campeones",
+     "sectionId": "patch-champions",
+     "midPatch": false,
+     "entity": {
+      "kind": "champion",
+      "id": "MonkeyKing",
+      "name": "Wukong"
+     },
+     "part": "W",
+     "partTitle": "W: Señuelo",
+     "spellKey": "MonkeyKingDecoy",
+     "tag": null,
+     "kind": "stat",
+     "attribute": "Daño del clon",
+     "before": "40 / 45 / 50 / 55 / 60%",
+     "after": "35 / 40 / 45 / 50 / 55%",
+     "text": "Daño del clon: 40 / 45 / 50 / 55 / 60% ⇒ 35 / 40 / 45 / 50 / 55%",
+     "id": "9e8f62fcfb26",
+     "section": "champions",
+     "tags": [
+      "Fighter",
+      "Tank"
+     ],
+     "verification": "unchecked",
+     "gameData": null,
+     "addedLater": false
+    },
+    {
+     "sectionTitle": "Campeones",
+     "sectionId": "patch-champions",
+     "midPatch": false,
+     "entity": {
+      "kind": "champion",
+      "id": "MonkeyKing",
+      "name": "Wukong"
+     },
+     "part": "R",
+     "partTitle": "R: Ciclón",
+     "spellKey": "MonkeyKingSpinToWin",
+     "tag": null,
+     "kind": "stat",
+     "attribute": "Enfriamiento",
+     "before": "130 / 110 / 90",
+     "after": "130 / 120 / 110",
+     "text": "Enfriamiento: 130 / 110 / 90 ⇒ 130 / 120 / 110",
+     "id": "5e9df0b7ac9e",
+     "section": "champions",
+     "tags": [
+      "Fighter",
+      "Tank"
+     ],
+     "verification": "unchecked",
+     "gameData": null,
+     "addedLater": false
+    }
+   ]
+  },
+  {
    "patch": "26.21",
    "publishedAt": "2026-10-20T18:00:00.000Z",
    "changes": [

@@ -1,7 +1,182 @@
 {
  "schemaVersion": 1,
- "updatedAt": "2026-12-07T08:09:55.038Z",
+ "updatedAt": "2026-12-09T03:07:20.060Z",
  "patches": [
+  {
+   "patch": "26.24",
+   "title": "Notas de la versión 26.24 de League of Legends",
+   "url": "https://www.leagueoflegends.com/es-mx/news/game-updates/league-of-legends-patch-26-24-notes/",
+   "publishedAt": "2026-12-08T19:00:00.000Z",
+   "counts": {
+    "total": 96,
+    "verified": 4,
+    "unchecked": 92,
+    "mismatch": 0
+   },
+   "changed": [
+    {
+     "kind": "champion",
+     "id": "Akshan",
+     "name": "Akshan",
+     "tags": [
+      "Marksman",
+      "Assassin"
+     ]
+    },
+    {
+     "kind": "champion",
+     "id": "Briar",
+     "name": "Briar",
+     "tags": [
+      "Fighter",
+      "Assassin"
+     ]
+    },
+    {
+     "kind": "champion",
+     "id": "Darius",
+     "name": "Darius",
+     "tags": [
+      "Fighter",
+      "Tank"
+     ]
+    },
+    {
+     "kind": "champion",
+     "id": "Ekko",
+     "name": "Ekko",
+     "tags": [
+      "Assassin",
+      "Mage"
+     ]
+    },
+    {
+     "kind": "champion",
+     "id": "Ivern",
+     "name": "Ivern",
+     "tags": [
+      "Support",
+      "Mage"
+     ]
+    },
+    {
+     "kind": "champion",
+     "id": "Kaisa",
+     "name": "Kai'Sa",
+     "tags": [
+      "Marksman",
+      "Mage"
+     ]
+    },
+    {
+     "kind": "champion",
+     "id": "Kennen",
+     "name": "Kennen",
+     "tags": [
+      "Mage"
+     ]
+    },
+    {
+     "kind": "champion",
+     "id": "Leona",
+     "name": "Leona",
+     "tags": [
+      "Tank",
+      "Support"
+     ]
+    },
+    {
+     "kind": "champion",
+     "id": "Neeko",
+     "name": "Neeko",
+     "tags": [
+      "Mage",
+      "Support"
+     ]
+    },
+    {
+     "kind": "champion",
+     "id": "Nocturne",
+     "name": "Nocturne",
+     "tags": [
+      "Fighter",
+      "Assassin"
+     ]
+    },
+    {
+     "kind": "champion",
+     "id": "Rumble",
+     "name": "Rumble",
+     "tags": [
+      "Fighter",
+      "Mage"
+     ]
+    },
+    {
+     "kind": "champion",
+     "id": "Ryze",
+     "name": "Ryze",
+     "tags": [
+      "Mage"
+     ]
+    },
+    {
+     "kind": "champion",
+     "id": "Shaco",
+     "name": "Shaco",
+     "tags": [
+      "Assassin"
+     ]
+    },
+    {
+     "kind": "champion",
+     "id": "Vayne",
+     "name": "Vayne",
+     "tags": [
+      "Marksman",
+      "Assassin"
+     ]
+    },
+    {
+     "kind": "champion",
+     "id": "MonkeyKing",
+     "name": "Wukong",
+     "tags": [
+      "Fighter",
+      "Tank"
+     ]
+    },
+    {
+     "kind": "champion",
+     "id": "Xayah",
+     "name": "Xayah",
+     "tags": [
+      "Marksman"
+     ]
+    },
+    {
+     "kind": "champion",
+     "id": "Ziggs",
+     "name": "Ziggs",
+     "tags": [
+      "Mage"
+     ]
+    },
+    {
+     "kind": "item",
+     "id": "6662",
+     "name": "Guantelete del Hijo del Hielo",
+     "tags": [
+      "Health",
+      "Armor",
+      "CooldownReduction",
+      "Slow",
+      "OnHit",
+      "AbilityHaste"
+     ]
+    }
+   ]
+  },
   {
    "patch": "26.23",
    "title": "Notas de la versión 26.23 de League of Legends",

@@ -8,6 +8,68 @@
  ],
  "entries": [
   {
+   "patch": "26.24",
+   "publishedAt": "2026-12-08T19:00:00.000Z",
+   "changes": [
+    {
+     "sectionTitle": "Campeones",
+     "sectionId": "patch-champions",
+     "midPatch": false,
+     "entity": {
+      "kind": "champion",
+      "id": "Darius",
+      "name": "Darius"
+     },
+     "part": "P",
+     "partTitle": "Pasiva: Hemorragia",
+     "spellKey": null,
+     "tag": null,
+     "kind": "stat",
+     "attribute": "Daño de sangrado por acumulación",
+     "before": "De 13 a 30 (+30% de Daño de Ataque adicional)",
+     "after": "De 13 a 30 (+25% de Daño de Ataque adicional)",
+     "text": "Daño de sangrado por acumulación: De 13 a 30 (+30% de Daño de Ataque adicional) ⇒ De 13 a 30 (+25% de Daño de Ataque adicional)",
+     "id": "e88bb644559e",
+     "section": "champions",
+     "tags": [
+      "Fighter",
+      "Tank"
+     ],
+     "verification": "unchecked",
+     "gameData": null,
+     "addedLater": false
+    },
+    {
+     "sectionTitle": "Campeones",
+     "sectionId": "patch-champions",
+     "midPatch": false,
+     "entity": {
+      "kind": "champion",
+      "id": "Darius",
+      "name": "Darius"
+     },
+     "part": "P",
+     "partTitle": "Pasiva: Hemorragia",
+     "spellKey": null,
+     "tag": null,
+     "kind": "stat",
+     "attribute": "Daño máximo de sangrado",
+     "before": "De 65 a 150 (+150% de Daño de Ataque adicional)",
+     "after": "De 65 a 150 (+125% de Daño de Ataque adicional)",
+     "text": "Daño máximo de sangrado: De 65 a 150 (+150% de Daño de Ataque adicional) ⇒ De 65 a 150 (+125% de Daño de Ataque adicional)",
+     "id": "4523c7e06dbe",
+     "section": "champions",
+     "tags": [
+      "Fighter",
+      "Tank"
+     ],
+     "verification": "unchecked",
+     "gameData": null,
+     "addedLater": false
+    }
+   ]
+  },
+  {
    "patch": "26.21",
    "publishedAt": "2026-10-20T18:00:00.000Z",
    "changes": [

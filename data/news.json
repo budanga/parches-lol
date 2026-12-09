@@ -1,5 +1,13 @@
 [
  {
+  "title": "Notas de la versión 26.24 de League of Legends",
+  "publishedAt": "2026-12-08T19:00:00.000Z",
+  "url": "https://www.leagueoflegends.com/es-mx/news/game-updates/league-of-legends-patch-26-24-notes",
+  "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/751f022d38016d2b0775e1114e775e86f66ad998-1920x1080.jpg?accountingTag=LoL",
+  "description": "¡Les damos la bienvenida a la última actualización de la 2026!",
+  "category": "game-updates"
+ },
+ {
   "title": "Resumen Anual de LoL 2026",
   "publishedAt": "2026-12-01T17:00:00.000Z",
   "url": "https://account.riotgames.com/#communication-preferences",
@@ -229,14 +237,6 @@
   "url": "https://www.youtube.com/watch?v=7FYfTSOdtXI",
   "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/7452ac49248df29e36e708f2d36ab3c09365bdd0-1920x1080.jpg?accountingTag=LoL",
   "description": "Cuándo retirarte y cuándo comprar: aquí tienes 5 consejos para dominar tu carril en LoL Classic.",
-  "category": "game-updates"
- },
- {
-  "title": "Entra a League of Legends Classic",
-  "publishedAt": "2026-07-30T07:00:00.000Z",
-  "url": "https://www.youtube.com/watch?v=3ExcBUbQMrs",
-  "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/2b7d1b7f87e260d94c8d6b50742acfddb787544f-1920x1080.jpg?accountingTag=LoL",
-  "description": "Todo lo que necesitas saber para dominar a los campeones, objetos y estrategias de LoL Classic.",
   "category": "game-updates"
  }
 ]

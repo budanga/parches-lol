@@ -7,6 +7,66 @@
  ],
  "entries": [
   {
+   "patch": "26.24",
+   "publishedAt": "2026-12-08T19:00:00.000Z",
+   "changes": [
+    {
+     "sectionTitle": "Campeones",
+     "sectionId": "patch-champions",
+     "midPatch": false,
+     "entity": {
+      "kind": "champion",
+      "id": "Ryze",
+      "name": "Ryze"
+     },
+     "part": "Q",
+     "partTitle": "Q: Descarga Eléctrica",
+     "spellKey": "RyzeQWrapper",
+     "tag": null,
+     "kind": "stat",
+     "attribute": "Tasa de Poder de Habilidad",
+     "before": "55%",
+     "after": "60%",
+     "text": "Tasa de Poder de Habilidad: 55% ⇒ 60%",
+     "id": "26aa8e54c7d7",
+     "section": "champions",
+     "tags": [
+      "Mage"
+     ],
+     "verification": "unchecked",
+     "gameData": null,
+     "addedLater": false
+    },
+    {
+     "sectionTitle": "Campeones",
+     "sectionId": "patch-champions",
+     "midPatch": false,
+     "entity": {
+      "kind": "champion",
+      "id": "Ryze",
+      "name": "Ryze"
+     },
+     "part": "E",
+     "partTitle": "E: Flujo de Hechizos",
+     "spellKey": "RyzeE",
+     "tag": null,
+     "kind": "stat",
+     "attribute": "Tasa de Poder de Habilidad",
+     "before": "50%",
+     "after": "60%",
+     "text": "Tasa de Poder de Habilidad: 50% ⇒ 60%",
+     "id": "18de6b0d6205",
+     "section": "champions",
+     "tags": [
+      "Mage"
+     ],
+     "verification": "unchecked",
+     "gameData": null,
+     "addedLater": false
+    }
+   ]
+  },
+  {
    "patch": "26.21",
    "publishedAt": "2026-10-20T18:00:00.000Z",
    "changes": [

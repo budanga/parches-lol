@@ -9,6 +9,70 @@
  ],
  "entries": [
   {
+   "patch": "26.24",
+   "publishedAt": "2026-12-08T19:00:00.000Z",
+   "changes": [
+    {
+     "sectionTitle": "ARAM: Caos",
+     "sectionId": "patch-aram:-mayhem",
+     "midPatch": false,
+     "entity": {
+      "kind": "item",
+      "id": "226668",
+      "name": "Ultrahidra"
+     },
+     "part": null,
+     "partTitle": null,
+     "spellKey": null,
+     "tag": null,
+     "kind": "stat",
+     "attribute": "Daño de la activa",
+     "before": "6% de Vida Máxima como daño físico adicional al objetivo + 10% de Vida Máxima como daño físico adicional a otros enemigos",
+     "after": "4% de Vida Máxima como daño físico adicional al objetivo + 7% de Vida Máxima como daño físico a otros enemigos",
+     "text": "Daño de la activa: 6% de Vida Máxima como daño físico adicional al objetivo + 10% de Vida Máxima como daño físico adicional a otros enemigos ⇒ 4% de Vida Máxima como daño físico adicional al objetivo + 7% de Vida Máxima como daño físico a otros enemigos",
+     "id": "d761b7a46403",
+     "section": "modes",
+     "tags": [
+      "Damage",
+      "LifeSteal",
+      "AbilityHaste"
+     ],
+     "verification": "unchecked",
+     "gameData": null,
+     "addedLater": false
+    },
+    {
+     "sectionTitle": "ARAM: Caos",
+     "sectionId": "patch-aram:-mayhem",
+     "midPatch": false,
+     "entity": {
+      "kind": "item",
+      "id": "226668",
+      "name": "Ultrahidra"
+     },
+     "part": null,
+     "partTitle": null,
+     "spellKey": null,
+     "tag": null,
+     "kind": "stat",
+     "attribute": "Daño de la pasiva",
+     "before": "80% de Daño de Ataque + 2% de Vida Máxima como daño físico",
+     "after": "60% de Daño de Ataque + 2% de Vida Máxima como daño físico",
+     "text": "Daño de la pasiva: 80% de Daño de Ataque + 2% de Vida Máxima como daño físico ⇒ 60% de Daño de Ataque + 2% de Vida Máxima como daño físico",
+     "id": "fdb8b14ddf03",
+     "section": "modes",
+     "tags": [
+      "Damage",
+      "LifeSteal",
+      "AbilityHaste"
+     ],
+     "verification": "unchecked",
+     "gameData": null,
+     "addedLater": false
+    }
+   ]
+  },
+  {
    "patch": "26.18",
    "publishedAt": "2026-09-09T18:00:00.000Z",
    "changes": [

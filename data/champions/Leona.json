@@ -8,6 +8,40 @@
  ],
  "entries": [
   {
+   "patch": "26.24",
+   "publishedAt": "2026-12-08T19:00:00.000Z",
+   "changes": [
+    {
+     "sectionTitle": "Campeones",
+     "sectionId": "patch-champions",
+     "midPatch": false,
+     "entity": {
+      "kind": "champion",
+      "id": "Leona",
+      "name": "Leona"
+     },
+     "part": "base",
+     "partTitle": "Estadísticas base",
+     "spellKey": null,
+     "tag": null,
+     "kind": "stat",
+     "attribute": "Armadura",
+     "before": "43",
+     "after": "38",
+     "text": "Armadura: 43 ⇒ 38",
+     "id": "0dd81528ba27",
+     "section": "champions",
+     "tags": [
+      "Tank",
+      "Support"
+     ],
+     "verification": "verified",
+     "gameData": null,
+     "addedLater": false
+    }
+   ]
+  },
+  {
    "patch": "25.18",
    "publishedAt": "2025-09-09T18:00:00.000Z",
    "changes": [

@@ -8,6 +8,96 @@
  ],
  "entries": [
   {
+   "patch": "26.24",
+   "publishedAt": "2026-12-08T19:00:00.000Z",
+   "changes": [
+    {
+     "sectionTitle": "Campeones",
+     "sectionId": "patch-champions",
+     "midPatch": false,
+     "entity": {
+      "kind": "champion",
+      "id": "Neeko",
+      "name": "Neeko"
+     },
+     "part": "base",
+     "partTitle": "Estadísticas base",
+     "spellKey": null,
+     "tag": null,
+     "kind": "stat",
+     "attribute": "Tasa de Velocidad de Ataque",
+     "before": "0.67",
+     "after": "0.7",
+     "text": "Tasa de Velocidad de Ataque: 0.67 ⇒ 0.7",
+     "id": "1fdc136a67fa",
+     "section": "champions",
+     "tags": [
+      "Mage",
+      "Support"
+     ],
+     "verification": "unchecked",
+     "gameData": null,
+     "addedLater": false
+    },
+    {
+     "sectionTitle": "Campeones",
+     "sectionId": "patch-champions",
+     "midPatch": false,
+     "entity": {
+      "kind": "champion",
+      "id": "Neeko",
+      "name": "Neeko"
+     },
+     "part": "W",
+     "partTitle": "W: División de Esencia",
+     "spellKey": "NeekoW",
+     "tag": null,
+     "kind": "stat",
+     "attribute": "Daño al impacto",
+     "before": "30 / 65 / 100 / 135 / 170 (+60% de Poder de Habilidad)",
+     "after": "30 / 65 / 100 / 135 / 170 (+60% de Poder de Habilidad) (+30% de Daño de Ataque adicional)",
+     "text": "Daño al impacto: 30 / 65 / 100 / 135 / 170 (+60% de Poder de Habilidad) ⇒ 30 / 65 / 100 / 135 / 170 (+60% de Poder de Habilidad) (+30% de Daño de Ataque adicional)",
+     "id": "fa8982d656cc",
+     "section": "champions",
+     "tags": [
+      "Mage",
+      "Support"
+     ],
+     "verification": "unchecked",
+     "gameData": null,
+     "addedLater": false
+    },
+    {
+     "sectionTitle": "Campeones",
+     "sectionId": "patch-champions",
+     "midPatch": false,
+     "entity": {
+      "kind": "champion",
+      "id": "Neeko",
+      "name": "Neeko"
+     },
+     "part": "E",
+     "partTitle": "E: Espiral Enredadiza",
+     "spellKey": "NeekoE",
+     "tag": null,
+     "kind": "stat",
+     "attribute": "Duración de inmovilización mínima",
+     "before": "0.7 / 0.9 / 1.1 / 1.3 / 1.5 seg",
+     "after": "0.9 / 1.1 / 1.3 / 1.5 / 1.7 seg",
+     "text": "Duración de inmovilización mínima: 0.7 / 0.9 / 1.1 / 1.3 / 1.5 seg ⇒ 0.9 / 1.1 / 1.3 / 1.5 / 1.7 seg",
+     "id": "c029d568e9ad",
+     "section": "champions",
+     "tags": [
+      "Mage",
+      "Support"
+     ],
+     "verification": "unchecked",
+     "gameData": null,
+     "addedLater": false
+    }
+   ]
+  },
+  {
    "patch": "26.20",
    "publishedAt": "2026-10-06T18:00:00.000Z",
    "changes": [

@@ -8,6 +8,68 @@
  ],
  "entries": [
   {
+   "patch": "26.24",
+   "publishedAt": "2026-12-08T19:00:00.000Z",
+   "changes": [
+    {
+     "sectionTitle": "Campeones",
+     "sectionId": "patch-champions",
+     "midPatch": false,
+     "entity": {
+      "kind": "champion",
+      "id": "Rumble",
+      "name": "Rumble"
+     },
+     "part": "R",
+     "partTitle": "R: El Equilibrador",
+     "spellKey": "RumbleCarpetBomb",
+     "tag": null,
+     "kind": "stat",
+     "attribute": "Daño cada 0.25 seg",
+     "before": "30 / 50 / 70 (+10% de Poder de Habilidad)",
+     "after": "30 / 50 / 70 (+12% de Poder de Habilidad)",
+     "text": "Daño cada 0.25 seg: 30 / 50 / 70 (+10% de Poder de Habilidad) ⇒ 30 / 50 / 70 (+12% de Poder de Habilidad)",
+     "id": "29c7b2fc00c7",
+     "section": "champions",
+     "tags": [
+      "Fighter",
+      "Mage"
+     ],
+     "verification": "unchecked",
+     "gameData": null,
+     "addedLater": false
+    },
+    {
+     "sectionTitle": "Campeones",
+     "sectionId": "patch-champions",
+     "midPatch": false,
+     "entity": {
+      "kind": "champion",
+      "id": "Rumble",
+      "name": "Rumble"
+     },
+     "part": "R",
+     "partTitle": "R: El Equilibrador",
+     "spellKey": "RumbleCarpetBomb",
+     "tag": null,
+     "kind": "stat",
+     "attribute": "Daño máximo",
+     "before": "600 / 1000 / 1400 (+200% de Poder de Habilidad)",
+     "after": "600 / 1000 / 1400 (+240% de Poder de Habilidad)",
+     "text": "Daño máximo: 600 / 1000 / 1400 (+200% de Poder de Habilidad) ⇒ 600 / 1000 / 1400 (+240% de Poder de Habilidad)",
+     "id": "c1701ced3907",
+     "section": "champions",
+     "tags": [
+      "Fighter",
+      "Mage"
+     ],
+     "verification": "unchecked",
+     "gameData": null,
+     "addedLater": false
+    }
+   ]
+  },
+  {
    "patch": "26.22",
    "publishedAt": "2026-11-03T19:00:00.000Z",
    "changes": [

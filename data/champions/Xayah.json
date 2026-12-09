@@ -7,6 +7,39 @@
  ],
  "entries": [
   {
+   "patch": "26.24",
+   "publishedAt": "2026-12-08T19:00:00.000Z",
+   "changes": [
+    {
+     "sectionTitle": "Campeones",
+     "sectionId": "patch-champions",
+     "midPatch": false,
+     "entity": {
+      "kind": "champion",
+      "id": "Xayah",
+      "name": "Xayah"
+     },
+     "part": "base",
+     "partTitle": "Estadísticas base",
+     "spellKey": null,
+     "tag": null,
+     "kind": "stat",
+     "attribute": "Crecimiento de Daño de Ataque",
+     "before": "3.5 / nivel",
+     "after": "3 / nivel",
+     "text": "Crecimiento de Daño de Ataque: 3.5 / nivel ⇒ 3 / nivel",
+     "id": "1575e1514e9a",
+     "section": "champions",
+     "tags": [
+      "Marksman"
+     ],
+     "verification": "unchecked",
+     "gameData": null,
+     "addedLater": false
+    }
+   ]
+  },
+  {
    "patch": "26.4",
    "publishedAt": "2026-02-18T19:00:00.000Z",
    "changes": [

@@ -7,6 +7,66 @@
  ],
  "entries": [
   {
+   "patch": "26.24",
+   "publishedAt": "2026-12-08T19:00:00.000Z",
+   "changes": [
+    {
+     "sectionTitle": "Campeones",
+     "sectionId": "patch-champions",
+     "midPatch": false,
+     "entity": {
+      "kind": "champion",
+      "id": "Ziggs",
+      "name": "Ziggs"
+     },
+     "part": "base",
+     "partTitle": "Estadísticas base",
+     "spellKey": null,
+     "tag": null,
+     "kind": "stat",
+     "attribute": "Maná",
+     "before": "480 + 23.5 / nivel",
+     "after": "420 + 40 / nivel",
+     "text": "Maná: 480 + 23.5 / nivel ⇒ 420 + 40 / nivel",
+     "id": "00d92fdf4a95",
+     "section": "champions",
+     "tags": [
+      "Mage"
+     ],
+     "verification": "unchecked",
+     "gameData": null,
+     "addedLater": false
+    },
+    {
+     "sectionTitle": "Campeones",
+     "sectionId": "patch-champions",
+     "midPatch": false,
+     "entity": {
+      "kind": "champion",
+      "id": "Ziggs",
+      "name": "Ziggs"
+     },
+     "part": "W",
+     "partTitle": "W: Carga Concentrada",
+     "spellKey": "ZiggsW",
+     "tag": null,
+     "kind": "stat",
+     "attribute": "Daño base",
+     "before": "70 / 105 / 140 / 175 / 210",
+     "after": "70 / 115 / 160 / 205 / 250",
+     "text": "Daño base: 70 / 105 / 140 / 175 / 210 ⇒ 70 / 115 / 160 / 205 / 250",
+     "id": "344506ef9532",
+     "section": "champions",
+     "tags": [
+      "Mage"
+     ],
+     "verification": "unchecked",
+     "gameData": null,
+     "addedLater": false
+    }
+   ]
+  },
+  {
    "patch": "26.23",
    "publishedAt": "2026-11-17T19:00:00.000Z",
    "changes": [

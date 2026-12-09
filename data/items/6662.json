@@ -12,6 +12,44 @@
  ],
  "entries": [
   {
+   "patch": "26.24",
+   "publishedAt": "2026-12-08T19:00:00.000Z",
+   "changes": [
+    {
+     "sectionTitle": "Objetos",
+     "sectionId": "patch-items",
+     "midPatch": false,
+     "entity": {
+      "kind": "item",
+      "id": "6662",
+      "name": "Guantelete del Hijo del Hielo"
+     },
+     "part": null,
+     "partTitle": null,
+     "spellKey": null,
+     "tag": null,
+     "kind": "stat",
+     "attribute": "Aceleración de Habilidad",
+     "before": "15",
+     "after": "20",
+     "text": "Aceleración de Habilidad: 15 ⇒ 20",
+     "id": "2590ccd8f2bb",
+     "section": "items",
+     "tags": [
+      "Health",
+      "Armor",
+      "CooldownReduction",
+      "Slow",
+      "OnHit",
+      "AbilityHaste"
+     ],
+     "verification": "unchecked",
+     "gameData": null,
+     "addedLater": false
+    }
+   ]
+  },
+  {
    "patch": "26.23",
    "publishedAt": "2026-11-17T19:00:00.000Z",
    "changes": [

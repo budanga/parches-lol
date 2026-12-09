@@ -8,6 +8,124 @@
  ],
  "entries": [
   {
+   "patch": "26.24",
+   "publishedAt": "2026-12-08T19:00:00.000Z",
+   "changes": [
+    {
+     "sectionTitle": "Campeones",
+     "sectionId": "patch-champions",
+     "midPatch": false,
+     "entity": {
+      "kind": "champion",
+      "id": "Akshan",
+      "name": "Akshan"
+     },
+     "part": "E",
+     "partTitle": "E: Pirueta Heroica",
+     "spellKey": "AkshanE",
+     "tag": null,
+     "kind": "stat",
+     "attribute": "Daño",
+     "before": "8 / 16 / 24 / 32 / 40 (+25% de Daño de Ataque) x (1 + 0.3 por cada 100% de Velocidad de Ataque adicional)",
+     "after": "12 / 21 / 30 / 39 / 48 (+25% de Daño de Ataque) x (1 + 0.3 por cada 100% de Velocidad de Ataque adicional)",
+     "text": "Daño: 8 / 16 / 24 / 32 / 40 (+25% de Daño de Ataque) x (1 + 0.3 por cada 100% de Velocidad de Ataque adicional) ⇒ 12 / 21 / 30 / 39 / 48 (+25% de Daño de Ataque) x (1 + 0.3 por cada 100% de Velocidad de Ataque adicional)",
+     "id": "3422b754456d",
+     "section": "champions",
+     "tags": [
+      "Marksman",
+      "Assassin"
+     ],
+     "verification": "unchecked",
+     "gameData": null,
+     "addedLater": false
+    },
+    {
+     "sectionTitle": "Campeones",
+     "sectionId": "patch-champions",
+     "midPatch": false,
+     "entity": {
+      "kind": "champion",
+      "id": "Akshan",
+      "name": "Akshan"
+     },
+     "part": "E",
+     "partTitle": "E: Pirueta Heroica",
+     "spellKey": "AkshanE",
+     "tag": null,
+     "kind": "stat",
+     "attribute": "Efectos al impacto y al atacar",
+     "before": "25% de daño",
+     "after": "30% de daño",
+     "text": "Efectos al impacto y al atacar: 25% de daño ⇒ 30% de daño",
+     "id": "a22c227dd33f",
+     "section": "champions",
+     "tags": [
+      "Marksman",
+      "Assassin"
+     ],
+     "verification": "unchecked",
+     "gameData": null,
+     "addedLater": false
+    },
+    {
+     "sectionTitle": "Campeones",
+     "sectionId": "patch-champions",
+     "midPatch": false,
+     "entity": {
+      "kind": "champion",
+      "id": "Akshan",
+      "name": "Akshan"
+     },
+     "part": "E",
+     "partTitle": "E: Pirueta Heroica",
+     "spellKey": "AkshanE",
+     "tag": null,
+     "kind": "text",
+     "attribute": null,
+     "before": null,
+     "after": null,
+     "text": "Corrección de error: Huracán ya no ignora esta reducción de daño",
+     "id": "37bf8caed9f3",
+     "section": "champions",
+     "tags": [
+      "Marksman",
+      "Assassin"
+     ],
+     "verification": "unchecked",
+     "gameData": null,
+     "addedLater": false
+    },
+    {
+     "sectionTitle": "Campeones",
+     "sectionId": "patch-champions",
+     "midPatch": false,
+     "entity": {
+      "kind": "champion",
+      "id": "Akshan",
+      "name": "Akshan"
+     },
+     "part": "R",
+     "partTitle": "R: Tu Merecido",
+     "spellKey": "AkshanR",
+     "tag": null,
+     "kind": "new",
+     "attribute": null,
+     "before": null,
+     "after": null,
+     "text": "NUEVO Balas: Aplica efectos al impacto y al atacar con un 30% de daño (5 / 6 / 7 balas)",
+     "id": "6dd997324e74",
+     "section": "champions",
+     "tags": [
+      "Marksman",
+      "Assassin"
+     ],
+     "verification": "unchecked",
+     "gameData": null,
+     "addedLater": false
+    }
+   ]
+  },
+  {
    "patch": "26.15",
    "publishedAt": "2026-07-28T18:00:00.000Z",
    "changes": [

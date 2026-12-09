@@ -7,6 +7,93 @@
  ],
  "entries": [
   {
+   "patch": "26.24",
+   "publishedAt": "2026-12-08T19:00:00.000Z",
+   "changes": [
+    {
+     "sectionTitle": "Campeones",
+     "sectionId": "patch-champions",
+     "midPatch": false,
+     "entity": {
+      "kind": "champion",
+      "id": "Shaco",
+      "name": "Shaco"
+     },
+     "part": "P",
+     "partTitle": "Pasiva: Puñalada en la Espalda",
+     "spellKey": null,
+     "tag": null,
+     "kind": "stat",
+     "attribute": "Daño adicional de Veneno de Doble Filo",
+     "before": "De 15 a 50 + 10% de Poder de Habilidad",
+     "after": "De 15 a 30 + 10% de Poder de Habilidad + 10% de Daño de Ataque adicional",
+     "text": "Daño adicional de Veneno de Doble Filo: De 15 a 50 + 10% de Poder de Habilidad ⇒ De 15 a 30 + 10% de Poder de Habilidad + 10% de Daño de Ataque adicional",
+     "id": "e0ecd33b14ee",
+     "section": "champions",
+     "tags": [
+      "Assassin"
+     ],
+     "verification": "unchecked",
+     "gameData": null,
+     "addedLater": false
+    },
+    {
+     "sectionTitle": "Campeones",
+     "sectionId": "patch-champions",
+     "midPatch": false,
+     "entity": {
+      "kind": "champion",
+      "id": "Shaco",
+      "name": "Shaco"
+     },
+     "part": "W",
+     "partTitle": "W: Caja Sorpresa",
+     "spellKey": "JackInTheBox",
+     "tag": null,
+     "kind": "stat",
+     "attribute": "Tasa de Poder de Habilidad contra varios objetivos",
+     "before": "12%",
+     "after": "10%",
+     "text": "Tasa de Poder de Habilidad contra varios objetivos: 12% ⇒ 10%",
+     "id": "3cfc359e976f",
+     "section": "champions",
+     "tags": [
+      "Assassin"
+     ],
+     "verification": "unchecked",
+     "gameData": null,
+     "addedLater": false
+    },
+    {
+     "sectionTitle": "Campeones",
+     "sectionId": "patch-champions",
+     "midPatch": false,
+     "entity": {
+      "kind": "champion",
+      "id": "Shaco",
+      "name": "Shaco"
+     },
+     "part": "W",
+     "partTitle": "W: Caja Sorpresa",
+     "spellKey": "JackInTheBox",
+     "tag": null,
+     "kind": "stat",
+     "attribute": "Tasa de Poder de Habilidad contra un solo objetivo",
+     "before": "18%",
+     "after": "15%",
+     "text": "Tasa de Poder de Habilidad contra un solo objetivo: 18% ⇒ 15%",
+     "id": "ff5285e72fcb",
+     "section": "champions",
+     "tags": [
+      "Assassin"
+     ],
+     "verification": "unchecked",
+     "gameData": null,
+     "addedLater": false
+    }
+   ]
+  },
+  {
    "patch": "26.1",
    "publishedAt": "2026-01-07T19:00:00.000Z",
    "changes": [

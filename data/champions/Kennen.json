@@ -7,6 +7,120 @@
  ],
  "entries": [
   {
+   "patch": "26.24",
+   "publishedAt": "2026-12-08T19:00:00.000Z",
+   "changes": [
+    {
+     "sectionTitle": "Campeones",
+     "sectionId": "patch-champions",
+     "midPatch": false,
+     "entity": {
+      "kind": "champion",
+      "id": "Kennen",
+      "name": "Kennen"
+     },
+     "part": "E",
+     "partTitle": "E: Impulso Relámpago",
+     "spellKey": "KennenLightningRush",
+     "tag": null,
+     "kind": "stat",
+     "attribute": "Duración de Velocidad de Ataque",
+     "before": "4",
+     "after": "5",
+     "text": "Duración de Velocidad de Ataque: 4 ⇒ 5",
+     "id": "a4973d9f7c47",
+     "section": "champions",
+     "tags": [
+      "Mage"
+     ],
+     "verification": "unchecked",
+     "gameData": null,
+     "addedLater": false
+    },
+    {
+     "sectionTitle": "Campeones",
+     "sectionId": "patch-champions",
+     "midPatch": false,
+     "entity": {
+      "kind": "champion",
+      "id": "Kennen",
+      "name": "Kennen"
+     },
+     "part": "E",
+     "partTitle": "E: Impulso Relámpago",
+     "spellKey": "KennenLightningRush",
+     "tag": null,
+     "kind": "stat",
+     "attribute": "Mejora de Velocidad de Ataque",
+     "before": "50 / 60 / 70 / 80 / 90%",
+     "after": "50 / 65 / 80 / 95 / 110%",
+     "text": "Mejora de Velocidad de Ataque: 50 / 60 / 70 / 80 / 90% ⇒ 50 / 65 / 80 / 95 / 110%",
+     "id": "e44c021d95a4",
+     "section": "champions",
+     "tags": [
+      "Mage"
+     ],
+     "verification": "unchecked",
+     "gameData": null,
+     "addedLater": false
+    },
+    {
+     "sectionTitle": "Campeones",
+     "sectionId": "patch-champions",
+     "midPatch": false,
+     "entity": {
+      "kind": "champion",
+      "id": "Kennen",
+      "name": "Kennen"
+     },
+     "part": "R",
+     "partTitle": "R: Tempestad Cercenante",
+     "spellKey": "KennenShurikenStorm",
+     "tag": null,
+     "kind": "stat",
+     "attribute": "Daño por impacto",
+     "before": "40 / 80 / 120",
+     "after": "50 / 85 / 120",
+     "text": "Daño por impacto: 40 / 80 / 120 ⇒ 50 / 85 / 120",
+     "id": "0022a2c09d04",
+     "section": "champions",
+     "tags": [
+      "Mage"
+     ],
+     "verification": "unchecked",
+     "gameData": null,
+     "addedLater": false
+    },
+    {
+     "sectionTitle": "Campeones",
+     "sectionId": "patch-champions",
+     "midPatch": false,
+     "entity": {
+      "kind": "champion",
+      "id": "Kennen",
+      "name": "Kennen"
+     },
+     "part": "R",
+     "partTitle": "R: Tempestad Cercenante",
+     "spellKey": "KennenShurikenStorm",
+     "tag": null,
+     "kind": "stat",
+     "attribute": "Daño máximo",
+     "before": "300 / 600 / 900",
+     "after": "375 / 637.5 / 900",
+     "text": "Daño máximo: 300 / 600 / 900 ⇒ 375 / 637.5 / 900",
+     "id": "e6f4d0e06b7c",
+     "section": "champions",
+     "tags": [
+      "Mage"
+     ],
+     "verification": "unchecked",
+     "gameData": null,
+     "addedLater": false
+    }
+   ]
+  },
+  {
    "patch": "26.20",
    "publishedAt": "2026-10-06T18:00:00.000Z",
    "changes": [
