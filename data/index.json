@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedAt": "2026-12-09T03:07:20.060Z",
+ "updatedAt": "2026-12-09T11:20:50.981Z",
  "patches": [
   {
    "patch": "26.24",
@@ -9,8 +9,8 @@
    "publishedAt": "2026-12-08T19:00:00.000Z",
    "counts": {
     "total": 96,
-    "verified": 4,
-    "unchecked": 92,
+    "verified": 19,
+    "unchecked": 77,
     "mismatch": 0
    },
    "changed": [
