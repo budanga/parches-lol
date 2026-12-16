@@ -1,5 +1,13 @@
 [
  {
+  "title": "Los grupos virtuales vuelven a reunirse",
+  "publishedAt": "2026-12-15T18:00:00.000Z",
+  "url": "https://www.youtube.com/watch?v=XzzNlCQV3F8",
+  "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/ad5121d003f8571ed45d12a1d4dadc22bf9ea5d5-1920x1080.jpg?accountingTag=LoL",
+  "description": "K/DA, True Damage, Gira prismática... Toda música de Riot empieza con un ritmo simple.",
+  "category": "dev"
+ },
+ {
   "title": "Notas de la versión 26.24 de League of Legends",
   "publishedAt": "2026-12-08T19:00:00.000Z",
   "url": "https://www.leagueoflegends.com/es-mx/news/game-updates/league-of-legends-patch-26-24-notes",
@@ -229,14 +237,6 @@
   "url": "https://www.youtube.com/watch?v=VUiFpTRV9o0",
   "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/02aa1f243cf8f43ca623afbed666f5f002f8d327-1920x1080.jpg?accountingTag=LoL",
   "description": "La jungla de LoL Classic es más peligrosa de lo que recuerdas. Descubre cómo sobrevivir en esta guía.",
-  "category": "game-updates"
- },
- {
-  "title": "Trucos y consejos para la fase de carriles",
-  "publishedAt": "2026-07-31T17:00:00.000Z",
-  "url": "https://www.youtube.com/watch?v=7FYfTSOdtXI",
-  "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/7452ac49248df29e36e708f2d36ab3c09365bdd0-1920x1080.jpg?accountingTag=LoL",
-  "description": "Cuándo retirarte y cuándo comprar: aquí tienes 5 consejos para dominar tu carril en LoL Classic.",
   "category": "game-updates"
  }
 ]
