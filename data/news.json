@@ -1,5 +1,13 @@
 [
  {
+  "title": "Tu Resumen Anual de LoL 2026 ya está aquí",
+  "publishedAt": "2026-12-17T18:15:00.000Z",
+  "url": "https://yearin.lol/",
+  "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/fb91062fc8d655a1b3d124b0ac9025ecdcd5d1dc-1920x1080.jpg?accountingTag=LoL",
+  "description": "Ingresa a YearIn.LoL para revivir los mejores y peores momentos de tu año en LoL.",
+  "category": "game-updates"
+ },
+ {
   "title": "Los grupos virtuales vuelven a reunirse",
   "publishedAt": "2026-12-15T18:00:00.000Z",
   "url": "https://www.youtube.com/watch?v=XzzNlCQV3F8",
@@ -229,14 +237,6 @@
   "url": "https://www.youtube.com/watch?v=qnJlQS-0M8A",
   "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/dfd89a8445637ee26a95b1bb758e6c8beaf43c2b-1920x1080.jpg?accountingTag=LoL",
   "description": "Marcas y sellos, glifos y quintaesencias. Las runas y maestrías son confusas, pero vamos a ayudarte.",
-  "category": "game-updates"
- },
- {
-  "title": "Sobrevive a la jungla",
-  "publishedAt": "2026-08-03T17:00:00.000Z",
-  "url": "https://www.youtube.com/watch?v=VUiFpTRV9o0",
-  "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/02aa1f243cf8f43ca623afbed666f5f002f8d327-1920x1080.jpg?accountingTag=LoL",
-  "description": "La jungla de LoL Classic es más peligrosa de lo que recuerdas. Descubre cómo sobrevivir en esta guía.",
   "category": "game-updates"
  }
 ]
