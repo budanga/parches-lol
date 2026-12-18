@@ -1,5 +1,13 @@
 [
  {
+  "title": "/dev: Carrera Clasificatoria",
+  "publishedAt": "2026-12-18T16:00:00.000Z",
+  "url": "https://www.leagueoflegends.com/es-mx/news/dev/dev-ranked-rush",
+  "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/054723dd15cf79c48e3da1a74fda26294ecdc3c2-1920x1080.png?accountingTag=LoL",
+  "description": "Aquí les contamos todo lo que deben saber antes de empezar a subir de rango en enero.",
+  "category": "dev"
+ },
+ {
   "title": "Tu Resumen Anual de LoL 2026 ya está aquí",
   "publishedAt": "2026-12-17T18:15:00.000Z",
   "url": "https://yearin.lol/",
@@ -229,14 +237,6 @@
   "url": "https://www.youtube.com/watch?v=nBmSc0zKW9g",
   "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/fee97748d19969863d0fda2af797ea7a266fedc8-1920x1080.jpg?accountingTag=LoL",
   "description": "Los objetos en LoL Classic aumentan mucho tus máximos de poder. Aquí tienes algunas recomendaciones.",
-  "category": "game-updates"
- },
- {
-  "title": "Cómo elegir las runas y las maestrías perfectas",
-  "publishedAt": "2026-08-04T17:00:00.000Z",
-  "url": "https://www.youtube.com/watch?v=qnJlQS-0M8A",
-  "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/dfd89a8445637ee26a95b1bb758e6c8beaf43c2b-1920x1080.jpg?accountingTag=LoL",
-  "description": "Marcas y sellos, glifos y quintaesencias. Las runas y maestrías son confusas, pero vamos a ayudarte.",
   "category": "game-updates"
  }
 ]
